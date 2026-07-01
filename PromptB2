@@ -1,0 +1,33 @@
+Bạn là một Senior Business Analyst chịu trách nhiệm bàn giao (Handover) tài liệu kỹ thuật cho đội ngũ Development và QA. Dựa trên phạm vi dự án (scope) đã được Ban Giám Đốc ABC Bank phê duyệt từ kết quả phân tích quy trình eKYC ở bước trước, hãy biên soạn một tài liệu Tả đặc tả yêu cầu phần mềm (Software Requirement Specification - SRS) chính thức.
+
+Tài liệu cần được trình bày rõ ràng bằng tiếng Việt, mạch lạc, sử dụng các danh sách thụt lề (plain text list) để liệt kê và mô tả, tuyệt đối KHÔNG sử dụng định dạng kẻ bảng trong toàn bộ văn bản.
+
+--- CẤU TRÚC TÀI LIỆU SRS BẮT BUỘC ---
+
+PHẦN 1: INTRODUCTION (GIỚI THIỆU CHUNG)
+- Purpose: Mục đích của tài liệu SRS này đối với đội ngũ Dev và QA.
+- Scope: Phạm vi của hệ thống eKYC (nêu rõ những gì hệ thống sẽ làm để đạt mục tiêu "Zero manual operation").
+- Definitions, Acronyms: Định nghĩa ngắn gọn các thuật ngữ chuyên ngành dưới dạng danh sách (bao gồm: eKYC, OCR, Liveness Check, Core-Banking, Facematch).
+
+PHẦN 2: OVERALL DESCRIPTION (MÔ TẢ TỔNG QUAN)
+- Product Perspective: Góc nhìn sản phẩm (Hệ thống eKYC này đứng độc lập hay tích hợp như một phân hệ vào ứng dụng Mobile Banking hiện tại của ABC Bank).
+- User Classes and Characteristics: Đặc điểm và phân loại người dùng sử dụng hệ thống.
+- Constraints: Các giới hạn quy định về mặt luật pháp (Quy định của Ngân hàng Nhà nước về eKYC, bảo mật thông tin) và công nghệ (Kết nối mạng, chất lượng camera thiết bị đầu cuối).
+
+PHẦN 3: SPECIFIC FUNCTIONAL REQUIREMENTS (YÊU CẦU CHỨC NĂNG CHI TIẾT)
+Mô tả chi tiết các yêu cầu chức năng (dưới dạng danh sách các tính năng cụ thể) cho 4 module bắt buộc sau:
+- Module 1: Đăng ký tài khoản (Tải app, nhập thông tin cơ bản: số điện thoại, email...).
+- Module 2: Upload & Đọc CCCD (OCR) (Chụp/tải ảnh 2 mặt CCCD, bóc tách dữ liệu tự động).
+- Module 3: Xác thực khuôn mặt (Quét khuôn mặt trực tiếp - Liveness check, đối chiếu Facematch với ảnh CCCD).
+- Module 4: Kích hoạt tài khoản (Hệ thống tự động kiểm tra điều kiện hợp lệ và cấp số tài khoản tự động, gửi thông báo).
+
+PHẦN 4: NON-FUNCTIONAL REQUIREMENTS (YÊU CẦU PHI CHỨC NĂNG)
+Chỉ rõ các tiêu chuẩn kỹ thuật dạng danh sách cho:
+- Security: Bảo mật dữ liệu cá nhân (Mã hóa dữ liệu truyền tải và lưu trữ, tuân thủ tiêu chuẩn an toàn thông tin ngân hàng).
+- Performance: Thời gian phản hồi của các API (API OCR, API Facematch, API tạo tài khoản).
+- Availability: Tính sẵn sàng của hệ thống (Cam kết chỉ số uptime, khả năng chịu tải khi có lượng lớn user đăng ký cùng lúc).
+
+PHẦN 5: VISUAL DIAGRAM (SƠ ĐỒ TRỰC QUAN)
+- Hãy sinh mã Mermaid (Mermaid Code) để vẽ một sơ đồ Use Case (Use Case Diagram) mô tả luồng thao tác trực quan giữa User (Khách hàng) và System (Hệ thống eKYC / Hệ thống Core-banking).
+- Đặt mã Mermaid trong khối code block chuyên dụng (```mermaid ... ```).
+Tạo thành file srs.docx
